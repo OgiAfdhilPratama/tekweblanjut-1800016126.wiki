@@ -61,5 +61,14 @@
 19.ini lah tampilan user saat berhasil login
 <img width="960" alt="35" src="https://user-images.githubusercontent.com/62319376/86900405-7f379d00-c135-11ea-8909-b49bf04aa8ee.png">
 
+20. buatlah akun yang lain, sehingga seperti dibawah ini
+<img width="960" alt="37" src="https://user-images.githubusercontent.com/62319376/86987369-10ebec80-c1c0-11ea-9552-2bca9b3c3a27.png">.
+
+21. tampilan berhasil login untuk akun salam (email: salama@gmail.com pass:1111)
+<img width="960" alt="38" src="https://user-images.githubusercontent.com/62319376/86987375-147f7380-c1c0-11ea-8cd6-7958beb22159.png">.
+
+22. tampilan berhasil login untuk akun afdhil ( email: afdhil@gmail.com pass:8888)
+<img width="960" alt="39" src="https://user-images.githubusercontent.com/62319376/86987377-15180a00-c1c0-11ea-8ec3-f7d2e94ecc06.png">
+
 
 
