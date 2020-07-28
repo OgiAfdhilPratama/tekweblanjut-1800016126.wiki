@@ -44,4 +44,14 @@ ng g c hapus // untuk dialog hapus
 10. codingan untuk ```login.component.css```
 ![13](https://user-images.githubusercontent.com/62319376/88669412-10cf7480-d10e-11ea-99cc-d3547d38ebbf.png).
 
-11.
+11. tampilan halaman login
+![14](https://user-images.githubusercontent.com/62319376/88671879-04005000-d111-11ea-9d79-3847880f9052.png).
+
+12. codingan untuk ```home.component.html```
+![15](https://user-images.githubusercontent.com/62319376/88673320-a967f380-d112-11ea-8cb0-d2f6475553c8.png)
+![16](https://user-images.githubusercontent.com/62319376/88673339-ae2ca780-d112-11ea-84fc-c2ee5b3d56c6.png).
+
+13. codingan untuk ```home.component.css```
+![17](https://user-images.githubusercontent.com/62319376/88673502-e46a2700-d112-11ea-81d2-07bb760a44ee.png).
+
+14. codingn untuk home.component.ts
