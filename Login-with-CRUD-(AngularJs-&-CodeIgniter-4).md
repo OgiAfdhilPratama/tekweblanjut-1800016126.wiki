@@ -23,4 +23,25 @@ ng g c hapus // untuk dialog hapus
 
 4. buat file ``` material.ts ``` pada folder ``` app ``` lalu masukan code berikut
 ![5](https://user-images.githubusercontent.com/62319376/88667138-2a22f180-d10b-11ea-9c98-d6a179e305f2.png)
-![6](https://user-images.githubusercontent.com/62319376/88667201-3e66ee80-d10b-11ea-8af5-13332f84b0ac.png)
+![6](https://user-images.githubusercontent.com/62319376/88667201-3e66ee80-d10b-11ea-8af5-13332f84b0ac.png).
+
+5. setelah itu pada ```app.module.ts``` masukan code seperti berikut
+![7](https://user-images.githubusercontent.com/62319376/88668244-8e928080-d10c-11ea-861c-7815ef86021b.png)
+![8](https://user-images.githubusercontent.com/62319376/88668256-92260780-d10c-11ea-8a1f-6fcd2a952b48.png).
+
+6. atur routingnya seperti berikut
+![9](https://user-images.githubusercontent.com/62319376/88668577-006aca00-d10d-11ea-9847-0020a77b63b6.png).
+
+7.pada ```app.component.html``` ubah jadi seperti ini
+![10](https://user-images.githubusercontent.com/62319376/88668723-31e39580-d10d-11ea-9c37-8abbcc2fd0cf.png).
+
+8. codingan untuk ```login.component.html```
+![11](https://user-images.githubusercontent.com/62319376/88669027-90107880-d10d-11ea-9586-6185b8864919.png).
+
+9. tambahkan fungsi masuk pada ```login.component.ts``` seperti gambar berikut
+![12](https://user-images.githubusercontent.com/62319376/88669211-cfd76000-d10d-11ea-824e-19aacc05467c.png).
+
+10. codingan untuk ```login.component.css```
+![13](https://user-images.githubusercontent.com/62319376/88669412-10cf7480-d10e-11ea-99cc-d3547d38ebbf.png).
+
+11.
