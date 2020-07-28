@@ -48,10 +48,57 @@ ng g c hapus // untuk dialog hapus
 ![14](https://user-images.githubusercontent.com/62319376/88671879-04005000-d111-11ea-9d79-3847880f9052.png).
 
 12. codingan untuk ```home.component.html```
-![15](https://user-images.githubusercontent.com/62319376/88673320-a967f380-d112-11ea-8cb0-d2f6475553c8.png)
+![15](https://user-images.githubusercontent.com/62319376/88688084-34e98080-d123-11ea-8c50-1689d029fc0e.png)
 ![16](https://user-images.githubusercontent.com/62319376/88673339-ae2ca780-d112-11ea-84fc-c2ee5b3d56c6.png).
 
 13. codingan untuk ```home.component.css```
 ![17](https://user-images.githubusercontent.com/62319376/88673502-e46a2700-d112-11ea-81d2-07bb760a44ee.png).
 
-14. codingn untuk home.component.ts
+14. codingn untuk ```home.component.ts```
+![18](https://user-images.githubusercontent.com/62319376/88688722-da9cef80-d123-11ea-991e-c2f395e0e5f2.png)
+![19](https://user-images.githubusercontent.com/62319376/88688762-e5578480-d123-11ea-9b90-a7cfeacbd1bf.png)
+![20](https://user-images.githubusercontent.com/62319376/88688800-ec7e9280-d123-11ea-81fe-c1d2069bb2d8.png).
+
+15.dan beginilah tampilan home
+![21](https://user-images.githubusercontent.com/62319376/88689012-2fd90100-d124-11ea-873f-c523ad137326.png).
+
+16.  berikutnya kita ubah codingan ```tambah.component.html``` menjadi seperti berikut
+![22](https://user-images.githubusercontent.com/62319376/88689188-61ea6300-d124-11ea-925e-851b4932fd58.png)
+
+17. ```tambah.component.css```
+![23](https://user-images.githubusercontent.com/62319376/88689333-89d9c680-d124-11ea-8657-61792b711369.png)
+
+18. ```tambah.component.ts```
+![24](https://user-images.githubusercontent.com/62319376/88689479-b7267480-d124-11ea-80f2-4355ba72e3a9.png)
+
+19. tampilan dialog tambah
+![25](https://user-images.githubusercontent.com/62319376/88689624-e937d680-d124-11ea-955b-152dc697f2be.png)
+
+20. berikutnya kita ubah ```hapus.component.html``` menjadi seperti ini
+![26](https://user-images.githubusercontent.com/62319376/88689777-1a180b80-d125-11ea-9b1f-79f82478ae04.png)
+
+21. ```hapus.component.css```
+![27](https://user-images.githubusercontent.com/62319376/88689887-3fa51500-d125-11ea-9464-4f5cf7862750.png)
+
+22. ```hapus.component.ts```
+![28](https://user-images.githubusercontent.com/62319376/88690011-66fbe200-d125-11ea-9c68-0ceabae97436.png)
+
+23.  tampilan dialog hapus alat berat
+![29](https://user-images.githubusercontent.com/62319376/88690198-97dc1700-d125-11ea-985a-a54e9c7c44b1.png)
+
+24. setelah itu kita mulai membuat rest-api dengan framework codeIgniter, pertama kita buat database project_uas dengan nama tabel komik dan sesuaikan kolomnya seperti dibawah ini
+![30](https://user-images.githubusercontent.com/62319376/88690397-d4a80e00-d125-11ea-82d9-ae05578177b5.png)
+
+25. selanjutnya config/database.php configurasikan menjadi seperti ini agar dapat membaca database project_uas
+![31](https://user-images.githubusercontent.com/62319376/88690767-336d8780-d126-11ea-9658-76eda418802a.png)
+
+26. kita buat controller baru bernama berat.php dan masukan codingan fungsi CRUD seperti berikut
+![32](https://user-images.githubusercontent.com/62319376/88690918-6283f900-d126-11ea-8596-a0887c5a9f43.png)
+
+27. jika sudah pada config/config.php ubah link base_url menjadi seperti ini
+![33](https://user-images.githubusercontent.com/62319376/88691052-8f381080-d126-11ea-99d3-77b34fe8242d.png)
+
+28. setelah itu kita integrasikan project angular yang sudah kita buat dengan rest-api yang sudah kita konfigurasi. pada project daftar komik kita buat services api dengan perintah
+```ng g service api```
+jika sudah tambah fungsi" berikut
+![34](https://user-images.githubusercontent.com/62319376/88691322-ea6a0300-d126-11ea-9f2f-c175c4f0723e.png)
