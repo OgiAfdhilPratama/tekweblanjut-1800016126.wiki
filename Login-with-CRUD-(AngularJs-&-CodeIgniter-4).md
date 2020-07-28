@@ -4,4 +4,19 @@ Pada kesempatan kali ini saya akan membuat sebuah web aplikasi menggunakan Angul
 ```html
 ng new aplikasidata
 ```
-<img width="960" alt="0" src="https://user-images.githubusercontent.com/62319376/88664176-df06df80-d106-11ea-975a-a0e755ea7afd.png">
+<img width="960" alt="0" src="https://user-images.githubusercontent.com/62319376/88664176-df06df80-d106-11ea-975a-a0e755ea7afd.png">.
+
+2. install material design pada projek angular kita dengan perintah
+```html
+ng add @angular/material
+```
+<img width="931" alt="2" src="https://user-images.githubusercontent.com/62319376/88665721-46be2a00-d109-11ea-822c-baee14577e7e.png">.
+
+3.buat component baru hapus, home, login, tambah dengan perintah
+```html
+ng g c login // untuk halaman login
+ng g c home // untuk halaman home
+ng g c tambah // untuk dialog tambah data
+ng g c hapus // untuk dialog hapus
+```
+![4](https://user-images.githubusercontent.com/62319376/88666559-6efa5880-d10a-11ea-89f2-319b11b9f430.png).
