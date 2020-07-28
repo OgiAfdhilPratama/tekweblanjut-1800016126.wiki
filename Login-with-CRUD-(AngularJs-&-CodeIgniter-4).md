@@ -102,3 +102,18 @@ ng g c hapus // untuk dialog hapus
 ```ng g service api```
 jika sudah tambah fungsi" berikut
 ![34](https://user-images.githubusercontent.com/62319376/88691322-ea6a0300-d126-11ea-9f2f-c175c4f0723e.png)
+
+29 melakukan fungsi CRUD
+-Create
+![35](https://user-images.githubusercontent.com/62319376/88692106-e2f72980-d127-11ea-8d59-5765e280d333.png)
+
+-Read
+![37](https://user-images.githubusercontent.com/62319376/88692535-5e58db00-d128-11ea-90b4-2215dd6ab171.png)
+
+-update
+![36](https://user-images.githubusercontent.com/62319376/88692118-e7234700-d127-11ea-9638-501fc2f02360.png)
+
+-Delete
+![38](https://user-images.githubusercontent.com/62319376/88692823-b7c10a00-d128-11ea-9d52-dd5a48492261.png)
+![39](https://user-images.githubusercontent.com/62319376/88692838-bb549100-d128-11ea-8254-cabb5b3b413e.png)
+
