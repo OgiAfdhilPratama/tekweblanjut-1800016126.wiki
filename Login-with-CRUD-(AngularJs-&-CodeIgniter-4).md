@@ -21,6 +21,6 @@ ng g c hapus // untuk dialog hapus
 ```
 ![4](https://user-images.githubusercontent.com/62319376/88666559-6efa5880-d10a-11ea-89f2-319b11b9f430.png).
 
-4. buat file ```html material.ts ``` pada folder ```html app ``` lalu masukan code berikut
+4. buat file ``` material.ts ``` pada folder ``` app ``` lalu masukan code berikut
 ![5](https://user-images.githubusercontent.com/62319376/88667138-2a22f180-d10b-11ea-9c98-d6a179e305f2.png)
 ![6](https://user-images.githubusercontent.com/62319376/88667201-3e66ee80-d10b-11ea-8af5-13332f84b0ac.png)
